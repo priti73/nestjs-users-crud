@@ -59,7 +59,7 @@ npm run test
 
 
 🧱 Project Folder Structure
-
+```
 src/
 ├── app.module.ts
 ├── main.ts
@@ -82,6 +82,7 @@ src/
 │   └── seed.ts
 .env
 
+```
 
 🧰 Code Implementation
 
